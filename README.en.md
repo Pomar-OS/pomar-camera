@@ -1,16 +1,16 @@
 [🇧🇷 Português](README.md) · 🇺🇸 English
 
-# Pomar Mirror
+# Pomar Camera
 
 Photos and videos with your camera, with a countdown, screen flash and 16 live effects.
 
-Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the Mac way of working to any computer running Ubuntu 24.04, especially old Macs. Development happens in `pomar-os`; this repository is a copy synced on every release, for anyone who wants to study or reuse just this program. The interface is in Brazilian Portuguese (in Pomar OS this app is called **Espelho**).
+Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the Mac way of working to any computer running Ubuntu 24.04, especially old Macs. Development happens in `pomar-os`; this repository is a copy synced on every release, for anyone who wants to study or reuse just this program. The interface is in Brazilian Portuguese (in Pomar OS this app is called **Câmera**).
 
 ## What it does
 
 - Three modes: four photos in a row (2×2 grid), a single photo and video with sound (MP4)
 - Live effects: Sepia, Black & White, Colored Pencil, Thermal Camera, X-Ray, Pop Art, Comic Book, Bulge, Twirl, Light Tunnel, Fish Eye and more
-- Photos are saved in Imagens ▸ Espelho (Pictures ▸ Espelho); Delete moves them to the Trash
+- Photos are saved in Imagens ▸ Câmera (Pictures ▸ Câmera); Delete moves them to the Trash
 - Without a camera, the app says so and disables the button
 
 ## Shortcuts

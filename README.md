@@ -1,6 +1,6 @@
 🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-# Pomar Espelho
+# Pomar Câmera
 
 Fotos e vídeos com a câmera, com contagem regressiva, flash na tela e 16 efeitos ao vivo.
 
@@ -10,7 +10,7 @@ Faz parte do **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, que dá o jei
 
 - Três modos: quatro fotos seguidas (grade 2×2), foto única e vídeo com som (MP4)
 - Efeitos ao vivo: Sépia, Preto e Branco, Lápis de Cor, Termal, Raio X, Pop Art, Quadrinhos, Bolha, Redemoinho, Túnel de Luz, Olho de Peixe e outros
-- As fotos ficam em Imagens ▸ Espelho; Delete manda para a Lixeira
+- As fotos ficam em Imagens ▸ Câmera; Delete manda para a Lixeira
 - Sem câmera, o app avisa e desliga o botão
 
 ## Atalhos
