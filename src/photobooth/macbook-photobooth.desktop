@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Espelho
+X-Pomar-Nome=photobooth
+GenericName=Câmera
+Comment=Tire fotos e grave vídeos com a câmera, com efeitos
+Exec=macbook-photobooth
+Icon=booth
+Categories=AudioVideo;Video;Recorder;
+Keywords=câmera;camera;foto;selfie;webcam;vídeo;espelho;
+X-Pomar-Keywords=câmera;camera;foto;selfie;webcam;vídeo;{palavras.photobooth}
+StartupWMClass=macbook-photobooth
