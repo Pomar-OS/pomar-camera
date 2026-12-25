@@ -568,7 +568,7 @@ class PhotoBooth(QMainWindow):
         def acao(menu, nome, atalho, f, marcavel=None):
             a = QAction(nome, self)
             if atalho:
-                a.setShortcut(QKeySequence(atalho))
+                a.setShortcuts([QKeySequence(x) for x in (atalho if isinstance(atalho, (list, tuple)) else [atalho])])
             if marcavel is not None:
                 a.setCheckable(True)
                 a.setChecked(marcavel)
@@ -586,8 +586,8 @@ class PhotoBooth(QMainWindow):
         acao(m, 'Apagar', 'Delete', self.apagar)
         m = self.menuBar().addMenu('Visualizar')
         acao(m, 'Mostrar Efeitos', 'Ctrl+E', lambda: (self.bt_efeitos.toggle(), self.alternar_efeitos()))
-        acao(m, 'Próximo Efeito', 'Ctrl+Right', lambda: self._passo_efeito(1))
-        acao(m, 'Efeito Anterior', 'Ctrl+Left', lambda: self._passo_efeito(-1))
+        acao(m, 'Próximo Efeito', ['Ctrl+Right', 'End'], lambda: self._passo_efeito(1))
+        acao(m, 'Efeito Anterior', ['Ctrl+Left', 'Home'], lambda: self._passo_efeito(-1))
         acao(m, 'Efeito Normal', 'Ctrl+Shift+E', lambda: self.escolher_efeito_nome('Normal'))
         m = self.menuBar().addMenu('Câmera')
         acao(m, 'Tirar Foto', 'Ctrl+T', self.disparar)
