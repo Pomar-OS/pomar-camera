@@ -22,6 +22,10 @@ try:
 except ImportError:
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'comum'))
     import marca
+try:
+    import som                        # comum/som.py: sons do sistema (Ajustes ▸ Som)
+except ImportError:
+    som = None
 from PyQt5.QtCore import QEvent, QPointF, QProcess, QRectF, QSize, QTimer, QUrl, Qt, pyqtSignal, QObject
 from PyQt5.QtGui import (QColor, QFont, QIcon, QImage, QKeySequence, QPainter, QPainterPath, QPalette, QPen,
                          QPixmap)
@@ -691,6 +695,8 @@ class PhotoBooth(QMainWindow):
             return
         self.previa.contagem = str(n)
         self.previa.update()
+        if som is not None:     # bipe da contagem 3-2-1
+            som.tocar('countdown-tick')
         QTimer.singleShot(int(self.contagem_s * 1000 / 3) or 1, lambda: self._contar(n - 1, fim))
 
     def _depois_contagem(self):
@@ -707,7 +713,9 @@ class PhotoBooth(QMainWindow):
         """Uma foto: flash, som e o quadro atual com o efeito escolhido."""
         if self.flash_ligado:
             self._flash()
-        if SOM:       # PipeWire (pw-play); paplay só se existir
+        if som is not None:     # obturador da marca (Ajustes ▸ Som)
+            som.tocar('camera-shutter')
+        elif SOM:       # PipeWire (pw-play); paplay só se existir
             for prog in ('pw-play', 'paplay'):
                 if subprocess.call(['which', prog], stdout=subprocess.DEVNULL) == 0:
                     QProcess.startDetached(prog, [SOM])
